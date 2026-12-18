@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Local data and memory
+*.db
+*.sqlite
+*.sqlite3
+data/
+logs/
+
+# macOS
+.DS_Store
